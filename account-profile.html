@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- =====================================================
+         BASIC SETTINGS
+    ====================================================== -->
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        LUNORA | Timeless Fashion
+    </title>
+
+    <!-- Connect CSS -->
+    <link
+        rel="stylesheet"
+        href="style/account-profile.css"
+    >
+
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <!-- Mobile Menu Button -->
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                type="button"
+                aria-label="Open menu"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+
+            <!-- Logo -->
+
+            <a href="#shop" class="brand">
+                <span>LUNORA</span>
+                <small>FASHION</small>
+            </a>
+
+
+            <!-- Desktop Navigation -->
+
+            <nav
+                class="desktop-navigation"
+                aria-label="Main navigation"
+            >
+
+                <a
+                    href="index.html"
+                    class="nav-link active"
+                >
+                    Home
+                </a>
+
+                <a
+                    href="shop.html"
+                    class="nav-link"
+                >
+                    Shop
+                </a>
+
+                <a
+                    href="#collections"
+                    class="nav-link"
+                >
+                    Collections
+                </a>
+
+                <a
+                    href="#about"
+                    class="nav-link"
+                >
+                    About
+                </a>
+
+                <a
+                    href="#contact"
+                    class="nav-link"
+                >
+                    Contact
+                </a>
+
+            </nav>
+
+
+            <!-- Header Actions -->
+
+            <div class="header-actions">
+
+                <!-- Search -->
+
+                <div class="search-box">
+
+                    <input
+                        type="search"
+                        id="search-input"
+                        placeholder="Search for products..."
+                    >
+
+                    <span>⌕</span>
+
+                </div>
+
+
+                <!-- Account -->
+
+                <a
+                
+                    href="account.html"
+                    class="action-button account-button"
+                    aria-label="My account"
+                >
+                     <svg
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                    >
+                        <circle
+                            cx="12"
+                            cy="8"
+                            r="4"
+                        ></circle>
+
+                        <path
+                            d="M4 21c0-4 3.5-7 8-7s8 3 8 7"
+                        ></path>
+                    </svg>
+                </a>
+
+
+                <!-- Wishlist -->
+
+                <a
+                    href="wishlist.html"
+                    class="action-button wishlist-button"
+                    aria-label="Wishlist"
+                >
+                    <svg
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                    >
+                        <path
+                            d="M20.8 8.7c0 5.5-8.8 10.3-8.8 10.3S3.2 14.2 3.2 8.7A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.6Z"
+                        ></path>
+                    </svg>
+
+                    <span class="item-count">0</span>
+                </a>
+
+
+                <!-- Cart -->
+
+                <a
+                    href="cart.html"
+                    class="action-button cart-button"
+                    aria-label="Shopping cart"
+                >
+                    <svg
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                    >
+                        <path
+                            d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 1.9-1.4L21 8H6"
+                        ></path>
+
+                        <circle
+                            cx="10"
+                            cy="20"
+                            r="1"
+                        ></circle>
+
+                        <circle
+                            cx="18"
+                            cy="20"
+                            r="1"
+                        ></circle>
+                    </svg>
+
+                    <span class="item-count" id="cart-count">0</span>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             MOBILE NAVIGATION
+        ================================== -->
+
+        <div
+            class="mobile-navigation"
+            id="mobileNavigation"
+        >
+
+            <nav
+                class="mobile-nav-links"
+                aria-label="Mobile navigation"
+            >
+
+                <a
+                    href="index.html"
+                    class="mobile-nav-link active"
+                >
+                    <span>Home</span>
+                    <span>01</span>
+                </a>
+
+                <a
+                    href="shop.html"
+                    class="mobile-nav-link"
+                >
+                    <span>Shop</span>
+                    <span>02</span>
+                </a>
+
+                <a
+                    href="#collections"
+                    class="mobile-nav-link"
+                >
+                    <span>Collections</span>
+                    <span>03</span>
+                </a>
+
+                <a
+                    href="#about"
+                    class="mobile-nav-link"
+                >
+                    <span>About</span>
+                    <span>04</span>
+                </a>
+
+                <a
+                    href="#contact"
+                    class="mobile-nav-link"
+                >
+                    <span>Contact</span>
+                    <span>05</span>
+                </a>
+
+            </nav>
+
+
+            <!-- Mobile Menu Footer -->
+
+            <div class="mobile-menu-footer">
+
+                <p>
+                    Timeless pieces.<br>
+                    Thoughtfully curated.
+                </p>
+
+                <a href="mailto:hello@aurelle.com">
+                    hello@aurelle.com
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- =====================================================
+         ACCOUNT PAGE
+    ====================================================== -->
+
+    <main class="account-page">
+
+
+        <!-- =================================================
+             PAGE TITLE
+        ================================================== -->
+
+        <section class="account-heading">
+
+            <p>
+                NOVIXA ACCOUNT
+            </p>
+
+            <h1>
+                My Account
+            </h1>
+
+            <span id="welcome-message">
+                Welcome back.
+            </span>
+
+        </section>
+
+
+
+        <!-- =================================================
+             ACCOUNT CONTENT
+        ================================================== -->
+
+        <section class="account-content">
+
+
+            <!-- =================================================
+                 SIDEBAR
+            ================================================== -->
+
+            <aside class="account-sidebar">
+
+
+                <!-- PROFILE PREVIEW -->
+
+                <div class="profile-preview">
+
+                    <div
+                        class="profile-avatar"
+                        id="profile-avatar"
+                    >
+                        N
+                    </div>
+
+                    <h2 id="sidebar-name">
+                        User
+                    </h2>
+
+                    <p id="sidebar-email">
+                        email@example.com
+                    </p>
+
+                </div>
+
+
+
+                <!-- ACCOUNT MENU -->
+
+                <nav class="account-menu">
+
+                    <button
+                        class="menu-item active"
+                        data-section="profile"
+                    >
+                        👤
+                        My Profile
+                    </button>
+
+
+                    <button
+                        class="menu-item"
+                        data-section="orders"
+                    >
+                        📦
+                        My Orders
+                    </button>
+
+
+                    <button
+                        class="menu-item"
+                        data-section="settings"
+                    >
+                        ⚙️
+                        Account Settings
+                    </button>
+
+
+                    <button
+                        class="menu-item logout"
+                        id="logout-button"
+                    >
+                        🚪
+                        Logout
+                    </button>
+
+                </nav>
+
+
+            </aside>
+
+
+
+            <!-- =================================================
+                 RIGHT SIDE
+            ================================================== -->
+
+            <div class="account-main">
+
+
+                <!-- =================================================
+                     PROFILE SECTION
+                ================================================== -->
+
+                <section
+                    class="account-section active-section"
+                    id="profile"
+                >
+
+                    <div class="section-title">
+
+                        <div>
+
+                            <p>
+                                PERSONAL INFORMATION
+                            </p>
+
+                            <h2>
+                                My Profile
+                            </h2>
+
+                        </div>
+
+
+                        <span class="verified">
+                            ✓ Account Active
+                        </span>
+
+                    </div>
+
+
+
+                    <!-- DETAILS -->
+
+                    <div class="details-card">
+
+
+                        <!-- FULL NAME -->
+
+                        <div class="detail">
+
+                            <span>
+                                Full Name
+                            </span>
+
+                            <strong id="full-name">
+                                —
+                            </strong>
+
+                        </div>
+
+
+
+                        <!-- EMAIL -->
+
+                        <div class="detail">
+
+                            <span>
+                                Email Address
+                            </span>
+
+                            <strong id="email">
+                                —
+                            </strong>
+
+                        </div>
+
+
+
+                        <!-- PHONE -->
+
+                        <div class="detail">
+
+                            <span>
+                                Phone Number
+                            </span>
+
+                            <strong id="phone">
+                                —
+                            </strong>
+
+                        </div>
+
+
+
+                        <!-- ACCOUNT CREATED -->
+
+                        <div class="detail">
+
+                            <span>
+                                Account Created
+                            </span>
+
+                            <strong id="created-date">
+                                —
+                            </strong>
+
+                        </div>
+
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- =================================================
+                     ORDERS SECTION
+                ================================================== -->
+
+                <section
+                    class="account-section"
+                    id="orders"
+                >
+
+                    <div class="section-title">
+
+                        <div>
+
+                            <p>
+                                SHOPPING HISTORY
+                            </p>
+
+                            <h2>
+                                My Orders
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        id="orders-container"
+                        class="orders-container"
+                    >
+
+                        <div class="empty-orders">
+
+                            <div>
+                                📦
+                            </div>
+
+                            <h3>
+                                No Orders Yet
+                            </h3>
+
+                            <p>
+                                Your orders will appear here
+                                after you make a purchase.
+                            </p>
+
+                            <a href="shop.html">
+                                Start Shopping
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- =================================================
+                     SETTINGS SECTION
+                ================================================== -->
+
+                <section
+                    class="account-section"
+                    id="settings"
+                >
+
+                    <div class="section-title">
+
+                        <div>
+
+                            <p>
+                                ACCOUNT
+                            </p>
+
+                            <h2>
+                                Account Settings
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="settings-card">
+
+
+                        <div class="setting-item">
+
+                            <div>
+
+                                <h3>
+                                    Email Address
+                                </h3>
+
+                                <p>
+                                    Your account email
+                                    cannot be changed here.
+                                </p>
+
+                            </div>
+
+                            <strong id="settings-email">
+                                —
+                            </strong>
+
+                        </div>
+
+
+
+                        <div class="setting-item">
+
+                            <div>
+
+                                <h3>
+                                    Password
+                                </h3>
+
+                                <p>
+                                    Keep your account secure
+                                    with a strong password.
+                                </p>
+
+                            </div>
+
+                            <span>
+                                ••••••••
+                            </span>
+
+                        </div>
+
+
+                    </div>
+
+                </section>
+
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="Script/account-profile.js"></script>
+
+</body>
+
+</html>

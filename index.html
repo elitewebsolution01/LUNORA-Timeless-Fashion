@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUNORA | Timeless Fashion</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    
+       <!-- =================================
+         HEADER
+    ================================== -->
+
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <!-- Mobile Menu Button -->
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                type="button"
+                aria-label="Open menu"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+
+            <!-- Logo -->
+
+            <a href="#shop" class="brand">
+                <span>LUNORA</span>
+                <small>FASHION</small>
+            </a>
+
+
+            <!-- Desktop Navigation -->
+
+            <nav
+                class="desktop-navigation"
+                aria-label="Main navigation"
+            >
+
+                <a
+                    href="index.html"
+                    class="nav-link active"
+                >
+                    Home
+                </a>
+
+                <a
+                    href="shop.html"
+                    class="nav-link"
+                >
+                    Shop
+                </a>
+
+                <a
+                    href="#collections"
+                    class="nav-link"
+                >
+                    Collections
+                </a>
+
+                <a
+                    href="#about"
+                    class="nav-link"
+                >
+                    About
+                </a>
+
+                <a
+                    href="#contact"
+                    class="nav-link"
+                >
+                    Contact
+                </a>
+
+            </nav>
+
+
+            <!-- Header Actions -->
+
+            <div class="header-actions">
+
+                <!-- Search -->
+
+                <div class="search-box">
+
+                    <input
+                        type="search"
+                        id="search-input"
+                        placeholder="Search for products..."
+                    >
+
+                    <span>⌕</span>
+
+                </div>
+
+
+                <!-- Account -->
+
+                <a
+                
+                    href="account.html"
+                    class="action-button account-button"
+                    aria-label="My account"
+                >
+                     <svg
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                    >
+                        <circle
+                            cx="12"
+                            cy="8"
+                            r="4"
+                        ></circle>
+
+                        <path
+                            d="M4 21c0-4 3.5-7 8-7s8 3 8 7"
+                        ></path>
+                    </svg>
+                </a>
+
+
+                <!-- Wishlist -->
+
+                <a
+                    href="wishlist.html"
+                    class="action-button wishlist-button"
+                    aria-label="Wishlist"
+                >
+                    <svg
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                    >
+                        <path
+                            d="M20.8 8.7c0 5.5-8.8 10.3-8.8 10.3S3.2 14.2 3.2 8.7A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.6Z"
+                        ></path>
+                    </svg>
+
+                    <span class="item-count">0</span>
+                </a>
+
+
+                <!-- Cart -->
+
+                <a
+                    href="cart.html"
+                    class="action-button cart-button"
+                    aria-label="Shopping cart"
+                >
+                    <svg
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                    >
+                        <path
+                            d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 1.9-1.4L21 8H6"
+                        ></path>
+
+                        <circle
+                            cx="10"
+                            cy="20"
+                            r="1"
+                        ></circle>
+
+                        <circle
+                            cx="18"
+                            cy="20"
+                            r="1"
+                        ></circle>
+                    </svg>
+
+                    <span class="item-count" id="cart-count">0</span>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             MOBILE NAVIGATION
+        ================================== -->
+
+        <div
+            class="mobile-navigation"
+            id="mobileNavigation"
+        >
+
+            <nav
+                class="mobile-nav-links"
+                aria-label="Mobile navigation"
+            >
+
+                <a
+                    href="index.html"
+                    class="mobile-nav-link active"
+                >
+                    <span>Home</span>
+                    <span>01</span>
+                </a>
+
+                <a
+                    href="shop.html"
+                    class="mobile-nav-link"
+                >
+                    <span>Shop</span>
+                    <span>02</span>
+                </a>
+
+                <a
+                    href="#collections"
+                    class="mobile-nav-link"
+                >
+                    <span>Collections</span>
+                    <span>03</span>
+                </a>
+
+                <a
+                    href="#about"
+                    class="mobile-nav-link"
+                >
+                    <span>About</span>
+                    <span>04</span>
+                </a>
+
+                <a
+                    href="#contact"
+                    class="mobile-nav-link"
+                >
+                    <span>Contact</span>
+                    <span>05</span>
+                </a>
+
+            </nav>
+
+
+            <!-- Mobile Menu Footer -->
+
+            <div class="mobile-menu-footer">
+
+                <p>
+                    Timeless pieces.<br>
+                    Thoughtfully curated.
+                </p>
+
+                <a href="mailto:hello@aurelle.com">
+                    hello@aurelle.com
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero" id="shop">
+
+
+            <!-- Hero Text -->
+
+            <div class="hero-copy">
+
+                <p class="eyebrow">
+                    NEW COLLECTION
+                </p>
+
+
+                <h1>
+                    Elevate Your
+                    <br>
+                    Everyday Style
+                </h1>
+
+
+                <p class="hero-text">
+
+                    Discover timeless pieces crafted for comfort,
+                    <br class="desktop">
+
+                    designed for elegance, made for you.
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+
+                    <a href="shop.html"
+                        class="btn btn-dark">
+
+                        Shop Now
+
+                        <span>
+                            →
+                        </span>
+
+                    </a>
+
+
+                    <button
+                        class="watch-btn"
+                        id="lookbookBtn">
+
+                        <span class="play">
+                            ▶
+                        </span>
+
+                        Watch Lookbook
+
+                    </button>
+
+
+                </div>
+
+
+                <!-- Benefits -->
+
+                <div class="benefits">
+
+
+                    <div>
+
+                        <b>
+                            🚙 
+                        </b>
+
+                        <span>
+
+                            <strong>
+                                Free Shipping
+                            </strong>
+
+                            On orders over $99
+
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <b>
+                            ♧
+                        </b>
+
+                        <span>
+
+                            <strong>
+                                Easy Returns
+                            </strong>
+
+                            30-day returns
+
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <b>
+                            ♢
+                        </b>
+
+                        <span>
+
+                            <strong>
+                                Secure Payment
+                            </strong>
+
+                            100% protected
+
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Hero Image -->
+
+            <div class="hero-image">
+
+                <img
+                    src="https://i.pinimg.com/1200x/18/fc/fc/18fcfc86e4493a4825ff25b4cf6c2873.jpg"
+                    alt="Woman wearing a cream blazer">
+
+
+                <div class="hero-index">
+
+                    <span>
+                        01
+                    </span>
+
+                    <i></i>
+
+                    <span>
+                        02
+                    </span>
+
+                    <span>
+                        03
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= CATEGORY-Stript================= -->
+
+        <section class="category-strip">
+
+
+            <a href="#">
+
+                <img
+                    src="https://i.pinimg.com/736x/ac/cd/f0/accdf0a8acaaa7bd55c0cafc018ff290.jpg"
+                    alt="Women">
+
+                <span>
+                    Women
+                </span>
+
+            </a>
+
+
+            <a href="#">
+
+                <img
+                    src="https://i.pinimg.com/736x/d6/99/01/d69901abd9d89bbb5c1c3485e9bc5c98.jpg"
+                    alt="Men">
+
+                <span>
+                    Men
+                </span>
+
+            </a>
+
+
+            <a href="#">
+
+                <img
+                    src="https://i.pinimg.com/1200x/ef/dc/f7/efdcf7db46ce25985b76f12c0f8f6283.jpg">
+
+                <span>
+                    Dresses
+                </span>
+
+            </a>
+
+
+            <a href="#">
+
+                <img
+                    src="https://i.pinimg.com/1200x/9a/15/a2/9a15a2ab5c9ce4514ee156bd15a17f69.jpg"
+                    alt="Tops">
+
+                <span>
+                    Tops
+                </span>
+
+            </a>
+
+
+            <a href="#">
+
+                <img
+                    src="https://i.pinimg.com/736x/8f/c4/24/8fc4245bdb6cb0ec54b3ab806dcac3cd.jpg"
+                    alt="Shoes">
+
+                <span>
+                    Shoes
+                </span>
+
+            </a>
+
+
+            <a href="#">
+
+                <img
+                    src="https://i.pinimg.com/736x/c1/90/72/c190729fcc72bab8633c642f5bc3c452.jpg"
+                    alt="Bags">
+
+                <span>
+                    Bags
+                </span>
+
+            </a>
+
+
+            <a href="#">
+
+                <img
+                    src="https://i.pinimg.com/1200x/55/9d/2e/559d2e5ed8cd3ae6ed5c4d227a428898.jpg"
+                    alt="Accessories">
+
+                <span>
+                    Glasses
+                </span>
+
+            </a>
+
+
+            <a href="#" class="sale-cat">
+
+                <img
+                    src="https://i.pinimg.com/736x/ee/97/4c/ee974cbde6beecef3e2ea55f389196dc.jpg"
+                    alt="Sale">
+
+                <span>
+                Accessories
+                </span>
+
+            </a>
+
+
+        </section>
+
+
+
+        <!-- ================= COLLECTIONS ================= -->
+
+        <section
+            class="section"
+            id="collections">
+
+
+            <div class="section-head">
+
+                <div>
+
+                    <p class="eyebrow">
+                        SHOP BY COLLECTION
+                    </p>
+
+                    <h2>
+                        Find Your
+                        <br>
+                        Perfect Style
+                    </h2>
+
+                </div>
+
+
+                <a href="#">
+                    View All Categories →
+                </a>
+
+            </div>
+
+
+
+            <div class="collection-grid">
+
+
+                <!-- Women -->
+
+                <a href="#"
+                    class="collection-card">
+
+                    <img
+                        src="https://i.pinimg.com/1200x/65/b3/a3/65b3a3b82353ca2ac807568d911fe45a.jpg"
+                        alt="Women's Collection">
+
+                    <div>
+
+                        <strong>
+                            Women's Collection
+                        </strong>
+
+                        <small>
+                            Explore Now →
+                        </small>
+
+                    </div>
+
+                </a>
+
+
+
+                <!-- Men -->
+
+                <a href="#"
+                    class="collection-card">
+
+                    <img
+                        src="https://i.pinimg.com/1200x/d5/7f/ae/d57fae01a9da6faf7ca2268289db07ce.jpg"
+                        alt="Men's Collection">
+
+                    <div>
+
+                        <strong>
+                            Men's Collection
+                        </strong>
+
+                        <small>
+                            Explore Now →
+                        </small>
+
+                    </div>
+
+                </a>
+
+
+
+                <!-- Dresses -->
+
+                <a href="#"
+                    class="collection-card">
+
+                    <img
+                        src="https://i.pinimg.com/736x/c1/90/72/c190729fcc72bab8633c642f5bc3c452.jpg"
+                        alt="Bags">
+
+                    <div>
+
+                        <strong>
+                            Bags
+                        </strong>
+
+                        <small>
+                            Explore Now →
+                        </small>
+
+                    </div>
+
+                </a>
+
+
+
+                <!-- Accessories -->
+
+                <a href="#"
+                    class="collection-card">
+
+                    <img
+                        src="https://i.pinimg.com/736x/14/57/d6/1457d6040d9d03993ffef5fe515596b8.jpg"
+                        alt="Accessories">
+
+                    <div>
+
+                        <strong>
+                            Accessories
+                        </strong>
+
+                        <small>
+                            Explore Now →
+                        </small>
+
+                    </div>
+
+                </a>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= PROMOTIONAL BANNERS ================= -->
+
+        <section class="promo-grid">
+
+
+            <!-- Spring Sale -->
+
+            <article class="promo-card">
+
+                <img
+                    src="https://i.pinimg.com/1200x/78/98/6b/78986b4e5d4d7740b23c2b162b620271.jpg"
+                    alt="Spring Sale">
+
+
+                <div>
+
+                    <p>
+                        LIMITED TIME OFFER
+                    </p>
+
+
+                    <h3>
+
+                        Spring Sale
+                        <br>
+                        Up to 50% Off
+
+                    </h3>
+
+
+                    <a href="#"
+                        class="btn btn-dark">
+
+                        Shop The Sale →
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- New Arrivals -->
+
+            <article class="promo-card">
+
+                <img
+                    src="https://i.pinimg.com/1200x/3e/8a/54/3e8a54005fe85863c1333c355bca55b0.jpg"
+                    alt="New Arrivals">
+
+
+                <div>
+
+                    <p>
+                        NEW ARRIVALS
+                    </p>
+
+
+                    <h3>
+
+                        Fresh Styles
+                        <br>
+                        Just Landed
+
+                    </h3>
+
+
+                    <a href="#"
+                        class="btn btn-dark">
+
+                        Explore New In →
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+        </section>
+
+
+
+        <!-- =============CATEGORIES================= -->
+
+        <section class="container section categories-section">  
+
+        <div class="section-heading">
+            
+                <div>
+
+                    <p class="eyebrow">
+                        SHOP BY COLLECTION
+                    </p>
+
+                    <h2>
+                        Find Your
+                        <br>
+                        Perfect Style
+                    </h2>
+
+                </div>
+
+            <a href="shop.html" class="view-all">
+                View All
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+
+
+        <div class="category-grid">
+
+
+            <!-- CLOTHING -->
+
+            <a
+                href="shop.html?category=clothing"
+                class="category-card"
+            >
+
+                <div class="category-image">
+
+                    <img
+                        src="https://i.pinimg.com/1200x/0c/93/d3/0c93d308d12a338aec7c822a4409cc35.jpg"
+                        alt="Clothing"
+                    >
+
+                </div>
+
+                <div class="category-info">
+
+                    <h3>Clothing</h3>
+
+                    <span>
+                        130 Items
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </div>
+
+            </a>
+
+
+
+            <!-- SHOES -->
+
+            <a
+                href="shop.html?category=shoes"
+                class="category-card"
+            >
+
+                <div class="category-image">
+
+                    <img
+                        src="https://i.pinimg.com/736x/8f/c4/24/8fc4245bdb6cb0ec54b3ab806dcac3cd.jpg"
+                        alt="Shoes"
+                    >
+
+                </div>
+
+                <div class="category-info">
+
+                    <h3>Shoes</h3>
+
+                    <span>
+                        65 Items
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </div>
+
+            </a>
+
+
+
+            <!-- HEADPHONES -->
+
+            <a
+                href="shop.html?category=headphones"
+                class="category-card"
+            >
+
+                <div class="category-image">
+
+                    <img
+                        src="https://i.pinimg.com/1200x/d8/67/e2/d867e25416f27feca2d56e08b4ce7523.jpg"
+                        alt="Headphones"
+                    >
+
+                </div>
+
+                <div class="category-info">
+
+                    <h3>Headphones</h3>
+
+                    <span>
+                        45 Items
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </div>
+
+            </a>
+
+
+
+            <!-- BAGS -->
+
+            <a
+                href="shop.html?category=bags"
+                class="category-card"
+            >
+
+                <div class="category-image">
+
+                    <img
+                        src="https://i.pinimg.com/736x/80/31/56/8031568d95eb5cfdb1aa06effdaa6b95.jpg"
+                        alt="Bags"
+                    >
+
+                </div>
+
+                <div class="category-info">
+
+                    <h3>Bags</h3>
+
+                    <span>
+                        60 Items
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </div>
+
+            </a>
+
+
+
+            <!-- WATCHES -->
+
+            <a
+                href="shop.html?category=watches"
+                class="category-card"
+            >
+
+                <div class="category-image">
+
+                    <img
+                        src="https://i.pinimg.com/736x/25/1a/e2/251ae2aadbacdf3dea0448918e798031.jpg"
+                        alt="Watches"
+                    >
+
+                </div>
+
+                <div class="category-info">
+
+                    <h3>Watches</h3>
+
+                    <span>
+                        36 Item
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </div>
+
+            </a>
+
+
+        </div>
+
+    </section>
+
+        <!-- ====================TRUST FEATURES============ -->
+
+    <section class="container trust-section">
+
+        <div class="trust-item">
+
+            <i class="fa-solid fa-truck-fast"></i>
+
+            <div>
+                <h3>Fast Delivery</h3>
+                <p>Reliable delivery across Nigeria</p>
+            </div>
+
+        </div>
+
+
+        <div class="trust-item">
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+            <div>
+                <h3>Secure Payment</h3>
+                <p>Your payment is protected</p>
+            </div>
+
+        </div>
+
+
+        <div class="trust-item">
+
+            <i class="fa-solid fa-rotate-left"></i>
+
+            <div>
+                <h3>Easy Returns</h3>
+                <p>30-day return policy</p>
+            </div>
+
+        </div>
+
+
+        <div class="trust-item">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <div>
+                <h3>24/7 Support</h3>
+                <p>We're here to help you</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+        <!-- ================= NEWSLETTER ================= -->
+
+        <section class="newsletter">
+
+
+            <img
+                src="https://i.pinimg.com/1200x/fc/e0/25/fce0252ff6f512a88c313403f2130447.jpg"
+                alt="Lunora Fashion"
+            >
+
+
+            <div>
+
+                <p>
+                    GET 10% OFF YOUR FIRST ORDER
+                </p>
+
+
+                <h2>
+                    Join Our Style List
+                </h2>
+
+
+                <span>
+                    Sign up for exclusive offers,
+                    new arrivals, and style inspiration.
+                </span>
+
+
+                <form id="newsletterForm">
+
+                    <input
+                        type="email"
+                        placeholder="Enter your email"
+                        required>
+
+                    <button>
+                        Subscribe
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer id="about">
+        <!-- Brand -->
+
+        <div class="footer-brand">
+            <div class="brand">
+                <span>
+                    LUNORA
+                </span>
+
+                <small>
+                    FASHION
+                </small>
+
+            </div>
+
+
+            <p>
+
+                Timeless fashion for
+                <br>
+
+                every moment. Designed
+                <br>
+
+                with you in mind.
+
+            </p>
+
+
+            <div class="socials">
+
+                <a href="#">
+                    ◎
+                </a>
+
+                <a href="#">
+                    f
+                </a>
+
+                <a href="#">
+                    p
+                </a>
+
+                <a href="#">
+                    ♪
+                </a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Shop -->
+
+        <div class="shop-footer">
+
+            <h5>
+                SHOP
+            </h5>
+
+            <a href="#">
+                All Products
+            </a>
+
+            <a href="#">
+                New Arrivals
+            </a>
+
+            <a href="#">
+                Women
+            </a>
+
+            <a href="#">
+                Men
+            </a>
+
+            <a href="#">
+                Sale
+            </a>
+
+        </div>
+
+
+
+        <!-- Customer Care -->
+
+        <div>
+
+            <h5>
+                CUSTOMER CARE
+            </h5>
+
+            <a href="#">
+                Contact Us
+            </a>
+
+            <a href="#">
+                Shipping & Delivery
+            </a>
+
+            <a href="#">
+                Returns & Exchanges
+            </a>
+
+            <a href="#">
+                Size Guide
+            </a>
+
+            <a href="#">
+                FAQs
+            </a>
+
+        </div>
+
+
+
+        <!-- About -->
+
+        <div>
+
+            <h5>
+                ABOUT US
+            </h5>
+
+            <a href="#">
+                Our Story
+            </a>
+
+            <a href="#">
+                Sustainability
+            </a>
+
+            <a href="#">
+                Careers
+            </a>
+
+            <a href="#">
+                Press
+            </a>
+
+            <a href="#">
+                Store Locator
+            </a>
+
+        </div>
+
+
+
+        <!-- Newsletter -->
+
+        <div>
+
+            <h5>
+                STAY CONNECTED
+            </h5>
+
+            <p>
+
+                Sign up for updates and get
+                <br>
+
+                10% off your first order.
+
+            </p>
+
+
+            <form id="footerForm">
+
+                <input
+                    type="email"
+                    placeholder="Enter your email"
+                    required>
+
+                <button>
+                    →
+                </button>
+
+            </form>
+
+        </div>
+    </footer>
+
+    <!-- Toast Message -->
+
+    <div
+        class="toast"
+        id="toast">
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,275 @@
+/* =========================================
+   ROOT
+========================================= */
+
+:root {
+
+    --black: #111;
+
+    --white: #fff;
+
+    --gray: #666;
+
+    --border: #ddd;
+
+    --light: #f7f7f7;
+
+}
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: var(--white);
+
+    color: var(--black);
+
+}
+
+
+/* =========================================
+   SUCCESS PAGE
+========================================= */
+
+.success-page {
+
+    width: 90%;
+
+    max-width: 650px;
+
+    margin: 80px auto;
+
+    padding: 50px 30px;
+
+    text-align: center;
+
+    border: 1px solid var(--border);
+
+}
+
+
+/* =========================================
+   SUCCESS ICON
+========================================= */
+
+.success-icon {
+
+    width: 75px;
+
+    height: 75px;
+
+    margin: 0 auto 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: var(--black);
+
+    color: var(--white);
+
+    font-size: 35px;
+
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.small-title {
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+
+}
+
+
+h1 {
+
+    font-size: 40px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.message {
+
+    color: var(--gray);
+
+    line-height: 1.7;
+
+    font-size: 14px;
+
+}
+
+
+/* =========================================
+   ORDER NUMBER
+========================================= */
+
+.order-number {
+
+    margin: 30px 0;
+
+    padding: 20px;
+
+    background: var(--light);
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+
+.order-number span {
+
+    color: var(--gray);
+
+    font-size: 13px;
+
+}
+
+
+.order-number strong {
+
+    font-size: 14px;
+
+}
+
+
+/* =========================================
+   CUSTOMER INFORMATION
+========================================= */
+
+.customer-info {
+
+    padding: 20px 0;
+
+    border-top: 1px solid var(--border);
+
+    border-bottom: 1px solid var(--border);
+
+}
+
+
+.customer-info p {
+
+    margin: 8px 0;
+
+    font-size: 13px;
+
+    color: var(--gray);
+
+}
+
+
+.customer-info strong {
+
+    color: var(--black);
+
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.buttons {
+
+    display: flex;
+
+    gap: 15px;
+
+    justify-content: center;
+
+    margin-top: 30px;
+
+}
+
+
+.buttons a {
+
+    padding: 14px 20px;
+
+    font-size: 12px;
+
+    text-decoration: none;
+
+}
+
+
+.primary-button {
+
+    background: var(--black);
+
+    color: var(--white);
+
+}
+
+
+.secondary-button {
+
+    border: 1px solid var(--black);
+
+    color: var(--black);
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .success-page {
+
+        margin: 40px auto;
+
+        padding: 40px 20px;
+
+    }
+
+
+    h1 {
+
+        font-size: 32px;
+
+    }
+
+
+    .buttons {
+
+        flex-direction: column;
+
+    }
+
+}
